@@ -27,7 +27,7 @@ export default function LoginPage() {
       if (result?.error) {
         const errorMsg = typeof result.error === 'string' 
           ? result.error 
-          : result.error?.message || 'Invalid email or password';
+          : 'Invalid email or password';
         setError(errorMsg);
       } else if (result?.ok || !result?.error) {
         router.push('/dashboard');
